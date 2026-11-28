@@ -1,5 +1,12 @@
 # Notes de version
 
+## 0.1.17
+
+- Le direct des caméras ne s'arrête plus quand la connexion du téléphone saute un instant (4G,
+  5G) : il reprend tout seul.
+- La maison reste réactive pendant le chargement des caméras : les images lentes ne bloquent plus
+  le reste. Demande une application Domocasa à jour.
+
 ## 0.1.16
 
 - Caméras plus rapides : à l'ouverture de l'écran Sécurité, l'application réveille les caméras à
