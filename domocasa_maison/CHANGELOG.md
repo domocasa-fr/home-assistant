@@ -1,5 +1,12 @@
 # Notes de version
 
+## 0.1.19
+
+- Les notifications des caméras arrivent tout de suite, sans attendre la photo ; la photo reste
+  dans l'Activité.
+- L'Activité garde aussi les personnes vues sans notification (quand quelqu'un est à la maison),
+  avec leur photo.
+
 ## 0.1.18
 
 - Les notifications des caméras montrent l'image prise au moment de la détection, même quand la
