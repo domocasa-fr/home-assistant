@@ -1,5 +1,11 @@
 # Notes de version
 
+## 0.1.18
+
+- Les notifications des caméras montrent l'image prise au moment de la détection, même quand la
+  caméra s'est rendormie.
+- Chaque coup de sonnette envoie sa notification, même s'il suit de près le précédent.
+
 ## 0.1.17
 
 - Le direct des caméras ne s'arrête plus quand la connexion du téléphone saute un instant (4G,
