@@ -120,16 +120,23 @@ aussi, sauf si on leur retire ce droit. Le technicien Domocasa ne voit jamais d'
 
 ### Notifications
 
-Une notification part avec la photo du passage quand une personne est détectée et que la maison
-est vide ou l'alarme en « Absent ». La sonnette notifie toujours. Ensuite, 2 minutes de silence
-pour la même caméra. Elles sont chiffrées de bout en bout : ni Apple, ni Google, ni Domocasa ne
-voient l'image. La tablette « Partagée » ne reçoit jamais de notification. Quand on sonne, les
-applications ouvertes montrent l'appel de la sonnette en plein écran.
+Une notification part tout de suite quand une personne est détectée et que la maison est vide ou
+l'alarme en « Absent ». La sonnette notifie toujours, à chaque coup. Après une personne détectée,
+2 minutes de silence pour la même caméra. Toucher la notification ouvre le direct de la caméra. La
+notification ne porte pas de photo, pour arriver sans attendre ; la photo du passage
+reste dans l'Activité. Elles sont chiffrées de bout en bout : ni Apple, ni Google, ni Domocasa ne
+voient ce qu'elles contiennent. La tablette « Partagée » ne reçoit jamais de notification. Quand
+on sonne, les applications ouvertes montrent l'appel de la sonnette en plein écran.
 
 ### Historique
 
 À chaque passage notifié, la box garde la photo et un clip de 15 secondes qu'elle enregistre
-elle-même ; le clip commence 5 à 9 secondes après la détection (réveil de la caméra). Tout reste
+elle-même ; le clip est demandé dès la détection et commence quand la caméra est réveillée (2 à 9
+secondes). La photo est celle que la caméra a prise à la détection ; à défaut (une sonnette ne la
+renouvelle pas quand on sonne), une image tirée du clip, une seconde et demie après son début,
+jamais une ancienne image de la caméra. Devant une sonnette, une personne vue lance aussi le clip,
+même quand quelqu'un est à la maison (sans notification) ; si elle sonne ensuite, le passage de la
+sonnette reprend ce clip, qui montre son arrivée, et l'Activité n'en garde qu'une ligne. Tout reste
 **dans la box** (dossier de l'app, jamais envoyé au cloud), 7 jours au plus et 512 Mo en tout :
 quand la place manque, la caméra qui en prend le plus perd d'abord ses passages les plus anciens.
 Sur la tablette « Partagée », l'historique ne s'ouvre qu'avec le code de l'alarme, pour 5 minutes.

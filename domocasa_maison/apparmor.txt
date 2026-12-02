@@ -33,6 +33,12 @@ profile domocasa_maison flags=(attach_disconnected,mediate_deleted) {
   /usr/bin/go2rtc cx -> go2rtc,
   # La passerelle arrête go2rtc (son sous-profil) ; aucun autre processus.
   signal (send) set=(term,kill) peer=@{profile_name}//go2rtc,
+  # La vignette d'un passage (30/11) : la passerelle lance le ffmpeg de l'image dans son
+  # SOUS-PROFIL `vignette` ci-dessous (`cx` sans nom : le sous-profil de la passerelle qui
+  # s'attache à /usr/bin/ffmpeg ; celui du son est un sous-profil de go2rtc), lui donne le clip sur
+  # son entrée standard, lit le JPEG sur sa sortie standard et le tue s'il dépasse son délai.
+  /usr/bin/ffmpeg cx,
+  signal (send) set=(term,kill) peer=@{profile_name}//vignette,
 
   # Données de l'app (identité de la maison, journal, appareils) et dossier de configuration.
   /data/ r,
@@ -127,5 +133,24 @@ profile domocasa_maison flags=(attach_disconnected,mediate_deleted) {
       deny /share/** rwklx,
       deny /backup/** rwklx,
     }
+  }
+
+  # ffmpeg de la vignette, lancé par la passerelle (30/11) : lit le clip sur son entrée standard
+  # et écrit le JPEG sur sa sortie standard, les tubes hérités de la passerelle. Ni réseau, ni
+  # fichier de l'app ou de HA, n'exécute rien.
+  profile vignette /usr/bin/ffmpeg flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    /usr/bin/ffmpeg mr,
+
+    # Arrêt par la passerelle (délai dépassé) ou par le Supervisor.
+    signal (receive) set=(term,int,kill),
+
+    deny network,
+    deny /data/** rwklx,
+    deny /config/** rwklx,
+    deny /homeassistant/** rwklx,
+    deny /share/** rwklx,
+    deny /backup/** rwklx,
   }
 }
