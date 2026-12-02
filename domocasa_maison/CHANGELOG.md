@@ -1,5 +1,14 @@
 # Notes de version
 
+## 0.1.20
+
+- Sonnette : le clip démarre dès qu'une personne est vue devant la porte, même quand quelqu'un
+  est à la maison ; on la voit arriver puis sonner, et l'Activité n'en garde qu'une ligne.
+- Le clip d'un passage est demandé dès la détection, sans attendre la photo : il commence
+  environ 4 secondes plus tôt.
+- La vignette d'un passage vient du clip quand la caméra n'a pas de photo récente : plus jamais
+  d'ancienne image.
+
 ## 0.1.19
 
 - Les notifications des caméras arrivent tout de suite, sans attendre la photo ; la photo reste
