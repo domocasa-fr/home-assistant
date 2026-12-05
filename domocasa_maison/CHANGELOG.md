@@ -1,5 +1,18 @@
 # Notes de version
 
+## 0.1.21
+
+- Écran Sécurité : l'image d'une caméra réveillée est prise à l'instant dans son direct ; celle
+  d'une caméra qui dort garde l'heure où elle a été prise, au lieu d'afficher « à l'instant » sur
+  une vieille image.
+- Clips des passages : le début abîmé d'un clip (caméra qui se réveille) est retiré, et un clip
+  qui ne se lit pas n'est plus gardé. La photo d'un passage n'est plus jamais une image grise.
+- Plusieurs logements sur une même box : la nouvelle option « Logements indépendants » ajoute un
+  logement séparé de la maison, par exemple une location à un autre étage. Il a son propre code QR,
+  avec son code à copier pour l'ajouter depuis le même téléphone, et ses propres téléphones ; on
+  n'y voit et on n'y commande que ses appareils et ses caméras, jamais ceux de la maison, et ses
+  notifications ne partent qu'à ses téléphones. Il n'a pas d'alarme. Sans cette option, rien ne change. Demande une application Domocasa à jour.
+
 ## 0.1.20
 
 - Sonnette : le clip démarre dès qu'une personne est vue devant la porte, même quand quelqu'un

@@ -118,6 +118,11 @@ direct s'arrête seul après 5 minutes sans activité, et 4 directs au plus sont
 temps dans la maison. Les personnes qui gèrent la maison voient les caméras ; les autres membres
 aussi, sauf si on leur retire ce droit. Le technicien Domocasa ne voit jamais d'image.
 
+Dans l'écran Sécurité, l'image d'une caméra déjà réveillée (l'écran réveille d'avance les
+caméras qu'il peut ouvrir) est prise dans son flux à l'instant, en 3 secondes au plus. Une caméra
+qui dort n'est jamais réveillée pour une image : on voit alors sa dernière image connue (souvent
+celle de sa dernière détection) avec l'heure où elle a été prise, jamais « à l'instant ».
+
 ### Notifications
 
 Une notification part tout de suite quand une personne est détectée et que la maison est vide ou
@@ -134,7 +139,9 @@ on sonne, les applications ouvertes montrent l'appel de la sonnette en plein éc
 elle-même ; le clip est demandé dès la détection et commence quand la caméra est réveillée (2 à 9
 secondes). La photo est celle que la caméra a prise à la détection ; à défaut (une sonnette ne la
 renouvelle pas quand on sonne), une image tirée du clip, une seconde et demie après son début,
-jamais une ancienne image de la caméra. Devant une sonnette, une personne vue lance aussi le clip,
+jamais une ancienne image de la caméra. Une caméra qui se réveille donne parfois quelques images
+abîmées au début (une bande d'image puis du gris) : la box retire ce début du clip, et ne garde pas
+un clip dont rien ne se lit ; la photo n'est jamais une image abîmée. Devant une sonnette, une personne vue lance aussi le clip,
 même quand quelqu'un est à la maison (sans notification) ; si elle sonne ensuite, le passage de la
 sonnette reprend ce clip, qui montre son arrivée, et l'Activité n'en garde qu'une ligne. Tout reste
 **dans la box** (dossier de l'app, jamais envoyé au cloud), 7 jours au plus et 512 Mo en tout :
