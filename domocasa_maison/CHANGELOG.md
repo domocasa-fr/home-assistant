@@ -1,5 +1,11 @@
 # Notes de version
 
+## 0.1.22
+
+- Plusieurs logements sur une même box : un logement ajouté pendant que la box tourne est pris en
+  compte en quelques minutes, avec son abonnement, au lieu d'attendre jusqu'à une heure (il restait
+  en pause entre-temps).
+
 ## 0.1.21
 
 - Écran Sécurité : l'image d'une caméra réveillée est prise à l'instant dans son direct ; celle
