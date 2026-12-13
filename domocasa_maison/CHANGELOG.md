@@ -1,5 +1,13 @@
 # Notes de version
 
+## 0.1.23
+
+- Caméras Eufy sur HomeBase : les photos des passages et les images de l'écran Sécurité ne sont
+  plus rayées de bandes grises. L'image envoyée par la HomeBase est remise à sa vraie taille, nette ;
+  une image qui ne peut pas être remise en état n'est jamais montrée.
+- Écran Sécurité : une image republiée à l'identique par Home Assistant garde l'heure où elle a été
+  prise, au lieu de paraître récente.
+
 ## 0.1.22
 
 - Plusieurs logements sur une même box : un logement ajouté pendant que la box tourne est pris en
