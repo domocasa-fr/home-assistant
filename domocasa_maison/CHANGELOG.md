@@ -1,5 +1,10 @@
 # Notes de version
 
+## 0.1.24
+
+- Activité : les photos des passages gardées avant la 0.1.23, rayées de bandes grises, s'affichent
+  désormais nettes ; une photo qui ne peut pas être remise en état n'est plus montrée.
+
 ## 0.1.23
 
 - Caméras Eufy sur HomeBase : les photos des passages et les images de l'écran Sécurité ne sont
