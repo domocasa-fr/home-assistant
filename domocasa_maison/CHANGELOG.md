@@ -1,5 +1,12 @@
 # Notes de version
 
+## 0.1.25
+
+- Caméras Eufy : quand une image de la HomeBase ne peut pas être remise en état, le journal de
+  l'application dit pourquoi (caméra, taille, raison), sans jamais l'image elle-même.
+- Fonctionnement plus fluide : la date des images et la remise en état des photos ne retiennent
+  plus le reste de la box, et la mémoire des dates d'images n'entre plus dans les sauvegardes.
+
 ## 0.1.24
 
 - Activité : les photos des passages gardées avant la 0.1.23, rayées de bandes grises, s'affichent
