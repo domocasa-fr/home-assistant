@@ -1,5 +1,20 @@
 # Notes de version
 
+## 0.1.26
+
+- Accueil de la tablette murale : la consommation de la maison en ce moment (compteur Linky avec
+  module ZLinky), la filtration de la piscine (kit Domocasa), la température du dehors et les
+  ambiances (scènes) de la pièce de vie.
+- « Tout rallumer » rallume d'un geste les lumières éteintes par « Tout éteindre », chacune à son
+  intensité d'avant ; le compte à rebours de l'alarme suit le vrai délai de sortie.
+- Une tablette partagée (sans compte) loin de la maison est annoncée « à la maison seulement »
+  plutôt que hors ligne.
+- Les ambiances qui touchent une serrure, l'alarme ou un autre logement ne sont plus proposées.
+- Une ambiance n'agit plus que sur les lumières, les prises, les volets et stores, la
+  climatisation, les ventilateurs et le son : celles qui touchent une aide de Home Assistant, un
+  interrupteur qui n'est pas une prise ou un ouvrant sans nature déclarée ne sont plus proposées.
+- La tablette murale affiche la consommation de la maison.
+
 ## 0.1.25
 
 - Caméras Eufy : quand une image de la HomeBase ne peut pas être remise en état, le journal de
