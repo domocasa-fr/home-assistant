@@ -1,5 +1,10 @@
 # Notes de version
 
+## 0.1.27
+
+- Activer l'accès à distance depuis l'app, à la maison, pour un téléphone installé avant les
+  comptes.
+
 ## 0.1.26
 
 - Accueil de la tablette murale : la consommation de la maison en ce moment (compteur Linky avec
