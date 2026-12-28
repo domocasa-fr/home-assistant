@@ -1,5 +1,12 @@
 # Notes de version
 
+## 0.1.28
+
+- Caméras : une image republiée par l'intégration Eufy garde l'heure de sa vraie détection, au lieu
+  de paraître toute récente.
+- Caméras : plus d'image abîmée (rayures) prise pendant le réveil d'une caméra à l'ouverture de
+  Sécurité.
+
 ## 0.1.27
 
 - Activer l'accès à distance depuis l'app, à la maison, pour un téléphone installé avant les
