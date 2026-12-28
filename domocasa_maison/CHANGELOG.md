@@ -1,5 +1,10 @@
 # Notes de version
 
+## 0.1.29
+
+- Caméras : le direct s'ouvre aussi depuis une tablette Android ; il restait bloqué sur « Réveil de
+  la caméra… ».
+
 ## 0.1.28
 
 - Caméras : une image republiée par l'intégration Eufy garde l'heure de sa vraie détection, au lieu
