@@ -1,5 +1,10 @@
 # Notes de version
 
+## 0.1.30
+
+- Caméras : les images prises pendant un direct et les photos de passage gardent leurs vraies
+  couleurs ; elles sortaient en bandes violettes.
+
 ## 0.1.29
 
 - Caméras : le direct s'ouvre aussi depuis une tablette Android ; il restait bloqué sur « Réveil de
